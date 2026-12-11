@@ -19,13 +19,13 @@ export const PLANS: Record<PlanId, Plan> = {
   essencial: {
     id: "essencial", name: "Plano Básico", value: 19.9, priceLabel: "19,90", checkoutUrl: CHECKOUT_ESSENCIAL,
     cta: "QUERO O PLANO BÁSICO", summary: "Para começar no universo do Amigurumi e Crochê.",
-    features: ["Conteúdo principal", "Técnicas básicas de crochê", "Introdução a amigurumis", "Orientações de produção", "Catálogo básico", "6 meses de acesso", "Garantia de 7 dias"],
+    features: ["Conteúdo principal do curso", "Técnicas básicas de crochê", "Introdução aos amigurumis", "Orientações de produção", "Catálogo básico de modelos", "6 meses de acesso", "Garantia de 7 dias"],
     accessMonths: 6, updates: false,
   },
   completo: {
     id: "completo", name: "Plano Completo", value: 37.9, priceLabel: "37,90", checkoutUrl: CHECKOUT_COMPLETO,
     cta: "SIM! QUERO O PLANO COMPLETO", summary: "Tudo o que você precisa para desenvolver suas habilidades no crochê!",
-    features: ["Curso completo", "Catálogo de amigurumis", "Catálogo de bolsas, flores e acessórios", "Guia de precificação", "Guia de fornecedores e materiais", "Materiais extras", "Acesso vitalício", "Atualizações", "Garantia de 7 dias"],
+    features: ["Curso completo de Amigurumi e Crochê", "Catálogo de modelos de amigurumis", "Catálogo de bolsas, flores e acessórios", "Guia de precificação para Crochê", "Guia de fornecedores e materiais", "4 bônus exclusivos", "Acesso vitalício ao conteúdo", "Atualizações do material", "Garantia de 7 dias"],
     accessMonths: null, updates: true,
   },
 };
@@ -33,23 +33,24 @@ export interface OfferTerms { pagamentoUnico: boolean | null; garantiaDias: numb
 export const OFFER_TERMS: OfferTerms = { pagamentoUnico: true, garantiaDias: 7, suporte: "" };
 export type PlanScope = "todos" | "completo";
 export const BONUSES: { visual: "guia" | "planilha" | "video"; title: string; text: string; planos: PlanScope }[] = [
-  { visual: "guia", title: "Catálogo Especial de Amigurumis", text: "Uma seleção de modelos para ampliar suas possibilidades de criação.", planos: "completo" },
-  { visual: "guia", title: "Catálogo de Bolsas, Flores e Acessórios", text: "Inspirações para diversificar os produtos que você pode produzir.", planos: "completo" },
-  { visual: "planilha", title: "Guia de Precificação para Crochê", text: "Orientações para considerar materiais, tempo de produção e custos ao definir seus preços.", planos: "completo" },
-  { visual: "guia", title: "Guia de Fornecedores e Materiais", text: "Referências para encontrar fios, agulhas e acessórios para suas peças.", planos: "completo" },
+  { visual: "guia", title: "Catálogo Especial de Amigurumis", text: "Uma seleção de modelos para ampliar suas ideias e ter novas peças para produzir.", planos: "completo" },
+  { visual: "guia", title: "Catálogo de Bolsas, Flores e Acessórios", text: "Explore outras possibilidades de criação e diversifique seus produtos.", planos: "completo" },
+  { visual: "planilha", title: "Guia de Precificação para Crochê", text: "Aprenda a considerar materiais, tempo de produção e outros custos na hora de definir seus preços.", planos: "completo" },
+  { visual: "guia", title: "Guia de Fornecedores e Materiais", text: "Tenha referências para encontrar fios, agulhas e acessórios utilizados na produção artesanal.", planos: "completo" },
 ];
 export const DELIVERABLES: { icon: "moldes" | "personagens" | "lembrancinhas" | "recorte" | "tags" | "cartoes" | "guia"; title: string; text: string; planos: PlanScope }[] = [
-  { icon: "guia", title: "Curso completo de Amigurumi e Crochê", text: "Conteúdo conforme o plano escolhido.", planos: "completo" },
-  { icon: "guia", title: "Aulas de pontos e técnicas", text: "Para desenvolver suas habilidades.", planos: "todos" },
-  { icon: "guia", title: "Receitas e modelos de amigurumis", text: "Diferentes possibilidades de criação.", planos: "todos" },
-  { icon: "guia", title: "Orientações de montagem e acabamento", text: "Para finalizar suas peças.", planos: "todos" },
-  { icon: "guia", title: "Bolsas, flores e acessórios", text: "Conteúdo do plano Completo.", planos: "completo" },
-  { icon: "guia", title: "Catálogo de modelos", text: "Básico ou especial, conforme o plano.", planos: "todos" },
-  { icon: "guia", title: "Guia de precificação", text: "Incluído no plano Completo.", planos: "completo" },
-  { icon: "guia", title: "Guia de materiais e fornecedores", text: "Incluído no plano Completo.", planos: "completo" },
-  { icon: "guia", title: "Acesso conforme o plano escolhido", text: "6 meses no Básico; vitalício no Completo.", planos: "todos" },
-  { icon: "guia", title: "Garantia de 7 dias", text: "Nos dois planos.", planos: "todos" },
+  { icon: "guia", title: "Curso de Amigurumi e Crochê Criativo", text: "Conteúdo organizado conforme o plano escolhido.", planos: "todos" },
+  { icon: "guia", title: "Aulas de pontos básicos e técnicas de produção", text: "Fundamentos para desenvolver suas habilidades e criar suas peças.", planos: "todos" },
+  { icon: "personagens", title: "Receitas e modelos de amigurumis", text: "Orientações para produzir bichinhos, bonecos e diferentes modelos.", planos: "todos" },
+  { icon: "recorte", title: "Orientações de montagem e acabamento", text: "Aprenda a unir partes, preencher e finalizar suas criações.", planos: "todos" },
+  { icon: "lembrancinhas", title: "Técnicas para criar bolsas, flores e acessórios", text: "Conteúdo extra para diversificar suas peças artesanais.", planos: "completo" },
+  { icon: "cartoes", title: "Catálogo de modelos", text: "Catálogo básico no plano Básico e catálogo ampliado no Completo.", planos: "todos" },
+  { icon: "tags", title: "Guia de precificação para Crochê", text: "Considere materiais, tempo de produção e outros custos ao definir seus preços.", planos: "completo" },
+  { icon: "guia", title: "Guia de materiais e fornecedores", text: "Referências para encontrar fios, agulhas e acessórios utilizados na produção artesanal.", planos: "completo" },
+  { icon: "guia", title: "Acesso ao conteúdo conforme o plano escolhido", text: "6 meses no Básico e acesso vitalício no Completo.", planos: "todos" },
+  { icon: "guia", title: "Garantia de 7 dias", text: "Prazo de garantia informado para os dois planos.", planos: "todos" },
 ];
+
 export const BENEFITS = [
   { title: "Peças artesanais valorizadas", text: "Crie bichinhos, bonecos, bolsas, flores e presentes personalizados que podem ser comercializados." },
   { title: "Possibilidade de renda extra", text: "Transforme seu conhecimento em produtos artesanais e comece a oferecer suas peças para outras pessoas." },
@@ -73,8 +74,8 @@ export const SUPPORT_MATERIALS = [
   { title: "Orientações de produção", text: "Consulte dicas para organizar seu trabalho e melhorar o acabamento das suas peças." },
 ];
 export const COMPARISON = {
-  without: ["Dificuldade para entender receitas e gráficos", "Pontos irregulares e formatos diferentes do esperado", "Dúvidas na montagem e no acabamento", "Falta de ideias de modelos"],
-  with: ["Aprender pontos e técnicas", "Acompanhar receitas organizadas", "Entender a montagem e a finalização", "Ter um catálogo de ideias para criar"],
+  without: ["Dificuldade para entender receitas e gráficos de crochê.", "Pontos irregulares e peças com formatos diferentes do esperado.", "Dúvidas na montagem e no acabamento dos amigurumis.", "Falta de ideias sobre quais modelos produzir."],
+  with: ["Aprenda os principais pontos e técnicas do crochê.", "Acompanhe receitas organizadas para produzir diferentes modelos.", "Entenda como montar e finalizar suas peças.", "Tenha um catálogo de ideias para ampliar suas possibilidades de criação."],
 };
 export const LANDING_COPY = {
   hero: {
