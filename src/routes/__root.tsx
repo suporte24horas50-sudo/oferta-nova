@@ -90,7 +90,7 @@ export const Route = createRootRoute({
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { name: "theme-color", content: "#101110" },
+      { name: "theme-color", content: "#0b0e0c" },
       { title: "Método Amigurumi & Crochê Criativo" },
       { name: "description", content: "Aprenda a criar amigurumis, bolsas, flores e peças artesanais de crochê com conteúdo organizado." },
       { property: "og:title", content: "Método Amigurumi & Crochê Criativo" },
@@ -120,7 +120,7 @@ export const Route = createRootRoute({
       },
       { rel: "dns-prefetch", href: "//pay.cakto.com.br" },
       { rel: "preconnect", href: "https://pay.cakto.com.br", crossOrigin: "anonymous" },
-      { rel: "icon", href: "/favicon.ico", type: "image/x-icon" },
+      { rel: "icon", href: "/favicon.svg", type: "image/svg+xml" },
     ],
   }),
   shellComponent: RootShell,
