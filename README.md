@@ -61,7 +61,7 @@ O GitHub Actions executa os testes e o build ao enviar alterações para `main`,
 
 ## Pendências para venda/publicação
 
-1. Inserir os dois links de checkout novos da Cakto em `src/config/offer.ts`.
+1. Inserir os dois links de checkout novos da Cakto em `src/config/offer.ts` (pendência externa; nenhum link foi fornecido ainda).
 2. Testar os dois botões e o rastreamento UTM/InitiateCheckout depois de inserir os links.
 3. Conferir a página no celular e no desktop.
 4. Confirmar no painel Git da Lovable que o projeto Moldesparaonatal está ligado a este repositório e à branch `main`.
