@@ -3,11 +3,12 @@
 ## Objetivo
 Apresentar a oferta digital de Amigurumi e Crochê Criativo com uma página de vendas mobile-first, clara e visualmente alinhada à referência escura em grafite e verde.
 
-## Projeto
+## Projeto de destino
 - Lovable: Moldesparaonatal
 - Project ID: `2fcf877f-ab6c-4a9c-9ee9-b8d6df0b2ea3`
-- GitHub repository: `suporte24horas50-sudo/oferta-nova`
+- GitHub repository editável nesta conexão: `suporte24horas50-sudo/oferta-nova`
 - Branch principal: `main`
+- A associação do remoto com o projeto Lovable deve ser confirmada no painel Git da Lovable.
 
 ## Estrutura ativa
 - Rota: `src/routes/index.tsx`
@@ -32,15 +33,15 @@ Apresentar a oferta digital de Amigurumi e Crochê Criativo com uma página de v
 - Não misturar conteúdo de Natal, marmitas, cubas ou outras ofertas.
 - Manter imagens ilustrativas identificadas como ilustração quando não forem fotos de alunas.
 
-## Finalização
+## Estado da implementação
 - [x] Página de Amigurumi ligada à rota inicial.
 - [x] Dados de planos, bônus, entregáveis e FAQ revisados.
 - [x] Tema escuro e verde aplicado.
-- [x] Testes automatizados e build validados na cópia de validação anterior.
-- [x] README, nome do pacote, lockfile e favicon atualizados.
-- [x] Metadados e identificação do projeto adicionados ao repositório.
-- [ ] Confirmar sincronização do repositório `oferta-nova` com o projeto Moldesparaonatal no painel Git da Lovable.
-- [ ] Habilitar/confirmar execução do workflow de validação neste repositório.
-- [ ] Inserir os novos links de checkout da Cakto.
-- [ ] Fazer conferência visual final no preview mobile e desktop.
-- [ ] Publicar a página na Lovable após a conferência e os checkouts.
+- [x] Testes e build aprovados no GitHub Actions (37 testes aprovados no último ciclo).
+- [x] README, nome do pacote, lockfile, favicon e documentação atualizados.
+- [x] Metadados de identificação do projeto adicionados ao repositório.
+- [x] Checkout sem link mostra aviso, não dispara InitiateCheckout e não redireciona.
+- [ ] Inserir os dois links novos de checkout da Cakto.
+- [ ] Confirmar vínculo remoto `oferta-nova` ↔ projeto Moldesparaonatal no painel Git da Lovable.
+- [ ] Revisar visualmente o preview mobile e desktop.
+- [ ] Publicar a página depois da configuração dos checkouts e da conferência visual.
