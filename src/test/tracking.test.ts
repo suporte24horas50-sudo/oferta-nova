@@ -61,9 +61,9 @@ describe("UTMify", () => {
 
 describe("UTMs no checkout", () => {
   it("captura só os parâmetros de rastreamento da URL", () => {
-    expect(pickTrackingParams("?utm_source=fb&utm_campaign=marmita&foo=1")).toEqual({
+    expect(pickTrackingParams("?utm_source=fb&utm_campaign=amigurumi-croche&foo=1")).toEqual({
       utm_source: "fb",
-      utm_campaign: "marmita",
+      utm_campaign: "amigurumi-croche",
     });
   });
 
