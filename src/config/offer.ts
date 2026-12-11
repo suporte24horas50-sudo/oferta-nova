@@ -68,10 +68,10 @@ export const MODULES = [
   { title: "Flores e peças personalizadas", text: "Aprenda a criar produtos diferentes para diversificar seu catálogo." },
   { title: "Precificação e vendas", text: "Entenda como calcular seus custos e definir preços para comercializar suas peças." },
 ];
-export const SUPPORT_MATERIALS = [
-  { title: "Catálogo de modelos", text: "Tenha diferentes inspirações de amigurumis, bichinhos e peças artesanais para reproduzir." },
-  { title: "Guia de materiais", text: "Conheça os principais materiais utilizados na produção e saiba o que procurar na hora de comprar." },
-  { title: "Orientações de produção", text: "Consulte dicas para organizar seu trabalho e melhorar o acabamento das suas peças." },
+export const SUPPORT_MATERIALS: { title: string; text: string; planos: PlanScope }[] = [
+  { title: "Catálogo de modelos", text: "Tenha diferentes inspirações de amigurumis, bichinhos e peças artesanais para reproduzir.", planos: "todos" },
+  { title: "Guia de materiais", text: "Conheça os principais materiais utilizados na produção e saiba o que procurar na hora de comprar.", planos: "completo" },
+  { title: "Orientações de produção", text: "Consulte dicas para organizar seu trabalho e melhorar o acabamento das suas peças.", planos: "todos" },
 ];
 export const COMPARISON = {
   without: ["Dificuldade para entender receitas e gráficos de crochê.", "Pontos irregulares e peças com formatos diferentes do esperado.", "Dúvidas na montagem e no acabamento dos amigurumis.", "Falta de ideias sobre quais modelos produzir."],
@@ -92,7 +92,7 @@ export const LANDING_COPY = {
   modules: { title: "O que você vai aprender?", text: "Um conteúdo organizado para ajudar você a evoluir desde os primeiros pontos até a criação de peças completas." },
   support: { title: "Nunca mais fique sem ideias do que produzir!", text: "Além das aulas, você terá acesso a materiais de apoio para facilitar sua produção e ajudar a colocar o aprendizado em prática." },
   bonuses: { title: "E tem mais: você também receberá materiais especiais!", text: "Além do conteúdo principal, o plano completo inclui materiais extras para facilitar sua jornada no artesanato." },
-  inspiration: { title: "Veja o que você poderá criar com crochê", text: "Conheça referências de peças artesanais e imagine novas possibilidades para desenvolver suas próprias criações.", note: "As avaliações reais serão exibidas quando estiverem disponíveis." },
+  inspiration: { title: "Inspire-se em novas criações de crochê", text: "Conheça referências de peças artesanais e imagine novas possibilidades para desenvolver suas próprias criações.", note: "Ainda não há depoimentos reais cadastrados. As imagens desta seção são referências ilustrativas e não representam trabalhos ou avaliações de alunas." },
   received: { title: "Tudo o que você recebe ao entrar" },
   guarantee: { title: "Sua compra é protegida por 7 dias!", subtitle: "Garantia incondicional de 7 dias", text: "Você poderá acessar o conteúdo e conhecer o material. Caso perceba que ele não atende às suas expectativas, poderá solicitar o reembolso dentro do prazo de 7 dias, conforme as condições da garantia.", highlight: "Você não precisa assumir riscos para conhecer o método." },
   closing: { title: "Comece hoje a criar suas próprias peças!", text: "Aprenda novas técnicas, desenvolva sua criatividade e descubra as possibilidades do universo do Amigurumi e do Crochê.", cta: "QUERO ACESSAR O MÉTODO AGORA" },
