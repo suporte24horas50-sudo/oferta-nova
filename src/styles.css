@@ -1,0 +1,248 @@
+/*
+ * Tailwind v4 entry: config lives here, with no tailwind.config.js or PostCSS plugin.
+ * - Keep every @import in this top block, above @theme and the rest of the file. Install an
+ *   npm package before @importing its CSS. Never @import a remote URL (web fonts, CDN CSS): the
+ *   build resolves @import from the filesystem. Load those with a <link> in the head() of
+ *   src/routes/__root.tsx and name the family in a --font-* token in @theme inline below.
+ */
+@import "tailwindcss" source(none);
+@source "../src";
+/* Generate styles for the live interface, not the unused template control library. */
+@source not "./components/ui";
+@source not "./test";
+@source "./components/ui/button.tsx";
+@source "./components/ui/sonner.tsx";
+
+@custom-variant dark (&:is(.dark *));
+
+/* Fontes variáveis locais: evitam a folha de estilo e as conexões do Google Fonts. */
+@font-face {
+  font-family: "Bricolage Grotesque";
+  font-style: normal;
+  font-weight: 600 800;
+  font-display: swap;
+  src: url("/__l5e/assets-v1/5dbcfbaf-1507-454d-b78f-083dab590883/bricolage-grotesque-latin.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Figtree";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("/__l5e/assets-v1/1f11d91a-118d-4f4c-9798-827e148b4acc/figtree-latin.woff2") format("woff2");
+}
+
+/*
+ * Design system definition.
+ *
+ * The design lives in this file: oklch color tokens on the shadcn variables
+ * (--background, --foreground, --primary, --secondary, --muted, --accent, ...) plus
+ * new tokens as needed, font tokens, and custom styles and animations.
+ *
+ * The @theme inline block maps CSS custom properties to Tailwind utility
+ * classes (e.g. --color-primary -> bg-primary, text-primary).
+ *
+ * The :root and .dark blocks define the actual color values using oklch.
+ * All colors MUST use oklch format.
+ *
+ * To add a new semantic color:
+ * 1. Add the variable to :root (light value) and .dark (dark value)
+ * 2. Register it in @theme inline as --color-<name>: var(--<name>)
+ */
+
+@theme inline {
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+  --radius-3xl: calc(var(--radius) + 12px);
+  --radius-4xl: calc(var(--radius) + 16px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-ring-offset-background: var(--background);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-primary-deep: var(--primary-deep);
+  --color-cta: var(--cta);
+  --color-cta-hover: var(--cta-hover);
+  --color-cta-foreground: var(--cta-foreground);
+  --color-cta-soft: var(--cta-soft);
+  --color-highlight: var(--highlight);
+  --font-display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Figtree", ui-sans-serif, system-ui, sans-serif;
+  --shadow-card: var(--shadow-card);
+  --shadow-cta: var(--shadow-cta);
+  --shadow-featured: var(--shadow-featured);
+}
+
+:root {
+  --radius: 0.5rem;
+  --background: oklch(0.135 0.003 150);
+  --foreground: oklch(0.97 0.003 150);
+  --card: oklch(0.19 0.005 150);
+  --card-foreground: var(--foreground);
+  --popover: var(--card);
+  --popover-foreground: var(--foreground);
+  --primary: oklch(0.72 0.19 150);
+  --primary-foreground: oklch(0.13 0.025 150);
+  --primary-deep: oklch(0.63 0.18 150);
+  --secondary: oklch(0.22 0.009 150);
+  --secondary-foreground: var(--foreground);
+  --muted: oklch(0.17 0.004 150);
+  --muted-foreground: oklch(0.72 0.006 150);
+  --accent: var(--secondary);
+  --accent-foreground: var(--foreground);
+  --cta: var(--primary);
+  --cta-hover: oklch(0.77 0.19 150);
+  --cta-foreground: var(--primary-foreground);
+  --cta-soft: var(--secondary);
+  --highlight: var(--primary);
+  --destructive: oklch(0.65 0.18 27);
+  --destructive-foreground: var(--foreground);
+  --border: oklch(0.29 0.005 150);
+  --input: var(--border);
+  --ring: var(--primary);
+  --shadow-card: 0 8px 28px oklch(0 0 0 / 16%);
+  --shadow-cta: 0 8px 28px oklch(0.72 0.19 150 / 12%);
+  --shadow-featured: 0 12px 40px oklch(0 0 0 / 20%);
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    letter-spacing: 0;
+  }
+
+  section[id] {
+    scroll-margin-top: 1rem;
+  }
+}
+
+@utility bg-hero {
+  background: var(--gradient-hero);
+}
+
+@utility bg-deep {
+  background: var(--gradient-deep);
+}
+
+@utility section-pad {
+  padding-block: 2.5rem;
+  @media (min-width: 768px) {
+    padding-block: 3.5rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+@utility eyebrow {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-cta);
+}
+
+
+/* Mobile-first rendering: keep every section in the document, but defer paint/layout work
+   for long sections until they approach the viewport. Intrinsic sizes reserve scroll space. */
+.below-fold-render {
+  content-visibility: auto;
+  contain-intrinsic-size: auto var(--below-fold-mobile, 760px);
+}
+.below-fold-xl { --below-fold-mobile: 1900px; }
+.below-fold-lg { --below-fold-mobile: 1320px; }
+.below-fold-md { --below-fold-mobile: 760px; }
+.below-fold-reviews { --below-fold-mobile: 1500px; }
+.below-fold-sm { --below-fold-mobile: 390px; }
+
+@media (min-width: 768px) {
+  .below-fold-render {
+    contain-intrinsic-size: auto var(--below-fold-desktop, 650px);
+  }
+  .below-fold-xl { --below-fold-desktop: 1120px; }
+  .below-fold-lg { --below-fold-desktop: 850px; }
+  .below-fold-md { --below-fold-desktop: 520px; }
+  .below-fold-reviews { --below-fold-desktop: 1000px; }
+  .below-fold-sm { --below-fold-desktop: 350px; }
+}
+
+/* Keep first interaction responsive and avoid forced smooth scrolling on small devices. */
+@media (max-width: 767px) {
+  html { scroll-behavior: auto; }
+}
+
+/* Active artisan offer: stable media dimensions and unframed section bands. */
+.amigurumi-section { padding-block: 4rem; }
+.amigurumi-container { width: min(1120px, 100% - 40px); margin-inline: auto; }
+.amigurumi-hero { position: relative; min-height: 690px; overflow: hidden; display: grid; align-items: center; }
+.amigurumi-hero-photo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 70% center; }
+.amigurumi-hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, var(--background) 0%, color-mix(in oklab, var(--background) 94%, transparent) 24%, color-mix(in oklab, var(--background) 75%, transparent) 49%, transparent 83%); }
+.amigurumi-hero-content { position: relative; z-index: 1; width: min(650px, 100%); padding-block: 4rem; }
+.amigurumi-hero h1 { font-size: 44px; line-height: 1.13; }
+.amigurumi-cta { border-radius: 6px; font-size: 13px; min-height: 56px; letter-spacing: 0; max-width: 440px; }
+.amigurumi-title { font-size: 34px; font-weight: 700; line-height: 1.2; text-wrap: balance; }
+.amigurumi-card { border: 1px solid var(--border); border-radius: 8px; background: var(--card); padding: 24px; }
+.amigurumi-photo { aspect-ratio: 4 / 3; width: 100%; object-fit: cover; }
+.amigurumi-photo-card { overflow: hidden; border: 1px solid var(--border); border-radius: 8px; background: var(--card); }
+@media (max-width: 767px) {
+  .amigurumi-section { padding-block: 3rem; }
+  .amigurumi-container { width: calc(100% - 36px); }
+  .amigurumi-hero { min-height: 0; display: flex; flex-direction: column; }
+  .amigurumi-hero-photo { position: relative; order: 2; aspect-ratio: 3 / 2; height: auto; }
+  .amigurumi-hero::after { display: none; }
+  .amigurumi-hero-content { padding-block: 2rem; }
+  .amigurumi-hero h1 { font-size: 32px; }
+  .amigurumi-title { font-size: 28px; }
+  .amigurumi-cta { width: 100%; }
+}
