@@ -36,8 +36,11 @@ Apresentar a oferta digital de Amigurumi e Crochê Criativo com uma página de v
 - [x] Página de Amigurumi ligada à rota inicial.
 - [x] Dados de planos, bônus, entregáveis e FAQ revisados.
 - [x] Tema escuro e verde aplicado.
-- [x] Testes automatizados e build validados em GitHub Actions.
-- [x] README e nome do pacote atualizados.
+- [x] Testes automatizados e build validados na cópia de validação anterior.
+- [x] README, nome do pacote, lockfile e favicon atualizados.
+- [x] Metadados e identificação do projeto adicionados ao repositório.
+- [ ] Confirmar sincronização do repositório `oferta-nova` com o projeto Moldesparaonatal no painel Git da Lovable.
+- [ ] Habilitar/confirmar execução do workflow de validação neste repositório.
 - [ ] Inserir os novos links de checkout da Cakto.
 - [ ] Fazer conferência visual final no preview mobile e desktop.
 - [ ] Publicar a página na Lovable após a conferência e os checkouts.
