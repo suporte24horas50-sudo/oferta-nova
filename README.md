@@ -8,6 +8,7 @@ Página de vendas digital para o Método Amigurumi & Crochê Criativo.
 - **ID:** `2fcf877f-ab6c-4a9c-9ee9-b8d6df0b2ea3`
 - **Editor:** https://lovable.dev/projects/2fcf877f-ab6c-4a9c-9ee9-b8d6df0b2ea3
 - **Prévia:** https://id-preview--2fcf877f-ab6c-4a9c-9ee9-b8d6df0b2ea3.lovable.app
+- **Status de publicação (checado em 10/12/2026):** ainda não publicado
 - **Branch principal:** `main`
 
 Este repositório contém a rota principal e a landing page de Amigurumi e Crochê. Não deve ser reutilizado por outros projetos/ofertas da conta.
