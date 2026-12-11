@@ -38,7 +38,6 @@ export const BONUSES: { visual: "guia" | "planilha" | "video"; title: string; te
   { visual: "planilha", title: "Guia de Precificação para Crochê", text: "Orientações para considerar materiais, tempo de produção e custos ao definir seus preços.", planos: "completo" },
   { visual: "guia", title: "Guia de Fornecedores e Materiais", text: "Referências para encontrar fios, agulhas e acessórios para suas peças.", planos: "completo" },
 ];
-export const NATAL_BONUSES = BONUSES.map(({ title, text }) => ({ title, text, label: "INCLUSO NO PLANO COMPLETO" }));
 export const DELIVERABLES: { icon: "moldes" | "personagens" | "lembrancinhas" | "recorte" | "tags" | "cartoes" | "guia"; title: string; text: string; planos: PlanScope }[] = [
   { icon: "guia", title: "Curso completo de Amigurumi e Crochê", text: "Conteúdo conforme o plano escolhido.", planos: "completo" },
   { icon: "guia", title: "Aulas de pontos e técnicas", text: "Para desenvolver suas habilidades.", planos: "todos" },
